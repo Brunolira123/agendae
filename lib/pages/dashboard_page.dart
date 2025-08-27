@@ -53,7 +53,7 @@ class _DashboardPageState extends State<DashboardPage> {
     final dataAtual = DateFormat(
       "EEEE, dd MMM",
       "pt_BR",
-    ).format(DateTime.now());
+    ).format(DateTime.now().toLocal());
 
     return Scaffold(
       backgroundColor: Colors.grey[100],

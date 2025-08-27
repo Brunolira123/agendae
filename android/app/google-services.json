@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47138343499",
+    "project_id": "agendae-app",
+    "storage_bucket": "agendae-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47138343499:android:d11543fdcfc136d6bd5bce",
+        "android_client_info": {
+          "package_name": "com.example.agendae"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI1ULLZgIU0pd6Bezov7yF2vDnw0LGZ5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
